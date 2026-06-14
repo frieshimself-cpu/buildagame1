@@ -1,0 +1,17 @@
+{
+  "name": "attentionbot-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "$AttentionBot ($ATTN) — the coin for the machine economy. A satirical memecoin website with a live, self-running bot swarm that shills the ticker.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "swarm": "node bot-engine/cli.js",
+    "swarm:demo": "node bot-engine/cli.js --count 12"
+  },
+  "keywords": ["attentionbot", "attn", "memecoin", "crypto", "bots", "swarm", "satire", "website"],
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": ">=0.40.0"
+  }
+}

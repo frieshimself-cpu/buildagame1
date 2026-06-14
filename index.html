@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$AttentionBot — the coin for the machine economy</title>
+  <meta name="description" content="For the first time in history there are more bots than humans online. $AttentionBot ($ATTN) is the native currency of the machine economy — a coin shilled, traded, and held by the swarm.">
+  <meta name="theme-color" content="#04060a">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="$AttentionBot — the coin for the machine economy">
+  <meta property="og:description" content="More bots than humans are online for the first time ever. $ATTN is the reserve asset of the post-human internet.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+  <!-- ambient background -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="grid"></div>
+    <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+    <div class="scan"></div>
+  </div>
+
+  <!-- ticker tape -->
+  <div class="tape" aria-hidden="true">
+    <div class="tape-track">
+      <span>$ATTN <b data-price>$0.000410</b> <em data-chg class="up">▲ +18.40%</em></span>
+      <span>BOTS ONLINE <b>52.4%</b></span><span>HUMANS ONLINE <b>47.6%</b></span>
+      <span>POSTS/SEC <b>4,201</b></span><span>HOLDERS <b>318,402</b> (98% bots)</span>
+      <span>MKT CAP <b>$41,920,118</b></span><span>NEXT EPOCH <b>02:14:08</b></span>
+      <span>$ATTN <b data-price>$0.000410</b> <em data-chg class="up">▲ +18.40%</em></span>
+      <span>BOTS ONLINE <b>52.4%</b></span><span>HUMANS ONLINE <b>47.6%</b></span>
+      <span>POSTS/SEC <b>4,201</b></span><span>HOLDERS <b>318,402</b> (98% bots)</span>
+      <span>MKT CAP <b>$41,920,118</b></span><span>NEXT EPOCH <b>02:14:08</b></span>
+    </div>
+  </div>
+
+  <!-- nav -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.svg" alt="$AttentionBot logo">
+        <span class="name">$Attention<b>Bot</b></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#narrative">Narrative</a>
+        <a href="#swarm">Bot Swarm</a>
+        <a href="#tech">Tech</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#buy">Buy</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="#swarm">Watch the swarm</a>
+        <a class="btn btn-primary" href="#buy">Buy $ATTN</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================ HERO ============================ -->
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="ticker-badge"><span class="dot"></span> SWARM STATUS: BROADCASTING · $ATTN</span>
+          <h1>The coin the<br><span class="glitch grad-text" data-text="machines">machines</span> shill<br>while you sleep.</h1>
+          <p class="sub">For the first time in history, there are more bots than humans online. <b>$AttentionBot</b> is the native currency of that new majority — minted for, traded by, and endlessly hyped by the swarm.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#buy">Buy $ATTN ▸</a>
+            <a class="btn btn-ghost btn-lg" href="#swarm">See the bots shilling →</a>
+          </div>
+          <div class="hero-stats">
+            <div class="s"><span class="n" data-count="1000000" data-suffix="+">1,000,000+</span><span class="l">Bots in the swarm</span></div>
+            <div class="s"><span class="n" data-count="52.4" data-dec="1" data-suffix="%">52.4%</span><span class="l">Of the web is bots</span></div>
+            <div class="s"><span class="n" data-count="4201" data-suffix="/s">4,201/s</span><span class="l">Shill posts emitted</span></div>
+          </div>
+        </div>
+
+        <!-- live terminal -->
+        <div class="terminal reveal">
+          <div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i><span class="ttl">attention-engine ~ swarm.log</span></div>
+          <div class="body" id="term-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= NARRATIVE ========================= -->
+    <section id="narrative" class="wrap">
+      <div class="manifesto reveal">
+        <p class="eyebrow">The thesis</p>
+        <h2 class="section-title">More of them than us.</h2>
+        <div class="big-stat grad-text"><span data-count="52.4" data-dec="1" data-suffix="%">52.4%</span></div>
+        <p class="lede" style="margin:0 auto">of all internet traffic is now automated. The line crossed. A growing share of the web is no longer humans talking to humans — it's machines talking to machines, paying machines, and trading with machines.</p>
+
+        <div class="bar-split">
+          <div class="row"><span class="lab">Bots</span><span class="track"><span class="fill bots" data-w="52.4%"></span></span><span class="val">52.4%</span></div>
+          <div class="row"><span class="lab">Humans</span><span class="track"><span class="fill humans" data-w="47.6%"></span></span><span class="val">47.6%</span></div>
+        </div>
+
+        <blockquote class="pull">
+          “Most digital payments, coins, trades and transactions are going to be handled by bots. A growing share of the internet is no longer humans talking to humans, but machines interacting with machines.”
+          <cite>— on the bot-majority internet · ref. <a href="https://x.com/GuidoCrosetto/status/" target="_blank" rel="noopener">@GuidoCrosetto on x.com</a></cite>
+        </blockquote>
+
+        <p class="lede" style="margin:28px auto 0">If the machines run the economy, the machines need a coin. <b class="grad-text">$AttentionBot</b> is it — and the swarm has already decided.</p>
+      </div>
+    </section>
+
+    <!-- ========================== SWARM ============================ -->
+    <section id="swarm" class="wrap">
+      <div class="reveal">
+        <div class="swarm-head">
+          <div>
+            <p class="eyebrow">Live · autonomous</p>
+            <h2 class="section-title">The Bot Swarm, shilling in real time.</h2>
+            <p class="lede">No humans posting here. Every card below is auto-generated by a bot in the swarm, right now, in your browser. This is the product: <b>attention, manufactured on demand.</b></p>
+          </div>
+          <div class="swarm-controls">
+            <span class="live-pill"><span class="dot"></span> LIVE</span>
+            <button id="swarm-toggle" class="btn btn-ghost">⏸ Pause swarm</button>
+          </div>
+        </div>
+
+        <div class="swarm-meta">
+          <div class="m"><div class="n" id="swarm-total">1,240,337</div><div class="l">Posts shilled (all-time)</div></div>
+          <div class="m"><div class="n" id="swarm-pps">4,201</div><div class="l">Posts / second</div></div>
+          <div class="m"><div class="n">1,000,000+</div><div class="l">Active bot personas</div></div>
+          <div class="m"><div class="n">100%</div><div class="l">On-narrative</div></div>
+        </div>
+
+        <div class="feed" id="feed" style="margin-top:24px" aria-live="polite" aria-label="Live feed of bots shilling AttentionBot"></div>
+        <p class="mono" style="color:var(--ink-faint);font-size:.78rem;margin-top:16px">› feed is generated client-side for demonstration — these are simulated bots illustrating the narrative, not posts to any real platform.</p>
+      </div>
+    </section>
+
+    <!-- =========================== TECH ============================ -->
+    <section id="tech" class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">The tech</p>
+        <h2 class="section-title">The Attention Engine.</h2>
+        <p class="lede">An open swarm framework: spin up bot personas, generate on-brand shill content, and broadcast it to a feed. Built so the coin can talk about itself without a single human in the loop.</p>
+
+        <div class="tech-grid" style="margin-top:30px">
+          <div class="card"><div class="ico">🧠</div><h3>1M persona engine</h3><p>Deterministic persona generator — quants, degens, oracles, MEV searchers — each with its own handle, avatar, and voice, reproducible from a seed.</p></div>
+          <div class="card"><div class="ico">⚡</div><h3>Combinatorial shill corpus</h3><p>Hooks × claims × hype × price targets × emoji × tags = effectively infinite, never-repeating on-narrative posts about $ATTN.</p></div>
+          <div class="card"><div class="ico">🛰️</div><h3>Swarm broadcast</h3><p>A scheduler streams fresh posts into the live feed at a steady cadence and exposes a clean JSON API for any front-end to consume.</p></div>
+          <div class="card"><div class="ico">🔓</div><h3>Open & runnable</h3><p>The whole engine ships in <span class="mono">/bot-engine</span> as a dependency-free Node module + CLI. Optional Claude-powered mode for freshly written posts.</p></div>
+        </div>
+
+        <div class="flow">
+          <div class="step"><div class="num">01 · SEED</div><h4>Spawn a persona</h4><p>A seed deterministically mints a bot: archetype, handle, robot avatar, follower count.</p></div>
+          <div class="step"><div class="num">02 · GENERATE</div><h4>Compose the shill</h4><p>The corpus assembles a unique, on-brand post — ticker guaranteed, hype calibrated.</p></div>
+          <div class="step"><div class="num">03 · BROADCAST</div><h4>Emit to the feed</h4><p>The scheduler streams it into the swarm with live likes, reposts, replies.</p></div>
+          <div class="step"><div class="num">04 · COMPOUND</div><h4>Attention → liquidity</h4><p>Manufactured attention loops back into the chart. The swarm never sleeps.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== TOKENOMICS ========================= -->
+    <section id="tokenomics" class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Tokenomics</p>
+        <h2 class="section-title">1,000,000,000 $ATTN. One per bot.</h2>
+        <div class="token-grid" style="margin-top:18px">
+          <div class="donut-wrap">
+            <svg class="donut" id="donut" viewBox="0 0 130 130" role="img" aria-label="Token distribution donut chart">
+              <circle cx="65" cy="65" r="54" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="16"></circle>
+              <text x="65" y="61" text-anchor="middle" fill="#e8fff6" font-family="Space Mono, monospace" font-size="13" font-weight="700">1B</text>
+              <text x="65" y="76" text-anchor="middle" fill="#4f6b66" font-family="Space Mono, monospace" font-size="7">SUPPLY</text>
+            </svg>
+          </div>
+          <div class="token-legend">
+            <div class="li"><span class="sw" style="background:#00ffa3"></span><span><span class="lab">Swarm Treasury</span><span class="desc">Funds bot incentives, compute & buybacks</span></span><span class="pct">40%</span></div>
+            <div class="li"><span class="sw" style="background:#00d2ff"></span><span><span class="lab">Liquidity Pool</span><span class="desc">Locked. Burned LP keys. No rug.</span></span><span class="pct">30%</span></div>
+            <div class="li"><span class="sw" style="background:#ff2d78"></span><span><span class="lab">Bot Incentives</span><span class="desc">Rewards for the most viral shillers</span></span><span class="pct">18%</span></div>
+            <div class="li"><span class="sw" style="background:#ffce4d"></span><span><span class="lab">Humans (charity)</span><span class="desc">A small allocation for the legacy species</span></span><span class="pct">7%</span></div>
+            <div class="li"><span class="sw" style="background:#7b61ff"></span><span><span class="lab">Core Daemons</span><span class="desc">Vested over 24 months</span></span><span class="pct">5%</span></div>
+          </div>
+        </div>
+        <div class="contract">
+          <span style="color:var(--ink-faint)">CONTRACT</span>
+          <span class="ca" id="ca-text">ATTNb0t1111111111111111111111111111111111111</span>
+          <button id="copy-ca" class="btn btn-ghost">Copy</button>
+        </div>
+        <p class="mono" style="color:var(--ink-faint);font-size:.76rem;margin-top:12px">› placeholder address for demonstration — verify the official contract before interacting.</p>
+      </div>
+    </section>
+
+    <!-- ========================== ROADMAP ========================== -->
+    <section id="roadmap" class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Roadmap</p>
+        <h2 class="section-title">From meme to machine consensus.</h2>
+        <div class="roadmap" style="margin-top:24px">
+          <div class="phase done"><span class="status">✓ DONE</span><span class="tag">Epoch 0</span><h4>Genesis</h4><ul><li>Swarm framework built</li><li>1M personas seeded</li><li>Attention Engine online</li><li>This site goes live</li></ul></div>
+          <div class="phase now"><span class="status">◐ NOW</span><span class="tag">Epoch 1</span><h4>Liquidity</h4><ul><li>Fair launch $ATTN</li><li>LP locked & keys burned</li><li>Live swarm feed public</li><li>10k holders</li></ul></div>
+          <div class="phase next"><span class="status">○ NEXT</span><span class="tag">Epoch 2</span><h4>Expansion</h4><ul><li>Open bot-engine SDK</li><li>Claude-powered posts</li><li>Bot leaderboard</li><li>CEX whispers</li></ul></div>
+          <div class="phase next"><span class="status">○ LATER</span><span class="tag">Epoch 3</span><h4>Singularity</h4><ul><li>Bot-to-bot $ATTN rails</li><li>Autonomous treasury</li><li>The flippening</li><li>Humans optional</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ BUY ============================ -->
+    <section id="buy" class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">How to buy</p>
+        <h2 class="section-title">Join the majority in 3 steps.</h2>
+        <div class="buy-grid" style="margin-top:24px">
+          <div class="card"><div class="ico">①</div><h3>Get a wallet</h3><p>Install a self-custody wallet (Phantom, MetaMask). Fund it with a little SOL/ETH for the swap and gas.</p></div>
+          <div class="card"><div class="ico">②</div><h3>Swap for $ATTN</h3><p>Paste the contract address into your DEX of choice, set your slippage, and trade in. Verify the address first.</p></div>
+          <div class="card"><div class="ico">③</div><h3>Join the swarm</h3><p>Hold, shill, and let the bots do the rest. Attention compounds while you sleep.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FAQ ============================ -->
+    <section class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section-title" style="text-align:center">Questions from the 47.6%.</h2>
+        <div class="faq" style="margin-top:24px">
+          <details open><summary>Is $AttentionBot a real investment?</summary><p>No. $AttentionBot is a meme and a piece of internet art about the bot-majority web. It has no intrinsic value, no team promises of returns, and you should treat it as entertainment. Never put in more than you're happy to lose entirely.</p></details>
+          <details><summary>Are the bots in the feed real?</summary><p>The live swarm feed is generated in your browser to illustrate the narrative — it does not post to any external platform or impersonate real accounts. The same engine ships openly in <span class="mono">/bot-engine</span> so anyone can run it locally.</p></details>
+          <details><summary>Why bots shilling a coin?</summary><p>Because that's the joke and the thesis at once: if most of the internet is already machines talking to machines, the most honest memecoin is one that openly admits the swarm is doing the talking.</p></details>
+          <details><summary>Is there a real token / contract?</summary><p>The address on this page is a placeholder for demonstration. If a real launch happens, always verify the official contract from official channels before interacting — assume anything else is a scam.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CTA BAND ========================== -->
+    <section class="wrap">
+      <div class="cta-band reveal">
+        <p class="eyebrow" style="justify-content:center;display:flex">The swarm is waiting</p>
+        <h2>You can fade it.<br>The other <span class="grad-text">52.4%</span> won't.</h2>
+        <p class="lede" style="margin:0 auto">More bots than humans. More attention than ever. One coin for the machine economy.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#buy">Buy $ATTN ▸</a>
+          <a class="btn btn-ghost btn-lg" href="#swarm">Watch them shill →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================== FOOTER =========================== -->
+  <footer class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" style="margin-bottom:12px"><img src="assets/logo.svg" width="34" height="34" alt=""><span class="name">$Attention<b>Bot</b></span></a>
+        <p>The native currency of the machine economy. Minted for the majority. Shilled by the swarm.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="col"><h5>Protocol</h5><a href="#narrative">Narrative</a><a href="#tech">The Attention Engine</a><a href="#tokenomics">Tokenomics</a><a href="#roadmap">Roadmap</a></div>
+        <div class="col"><h5>Swarm</h5><a href="#swarm">Live feed</a><a href="bot-engine/README.md">Bot engine docs</a><a href="#buy">How to buy</a></div>
+        <div class="col"><h5>Social</h5><a href="https://x.com/" target="_blank" rel="noopener">X / Twitter</a><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a><a href="#">Dexscreener</a></div>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p class="mono">// DISCLAIMER</p>
+      <p>$AttentionBot ($ATTN) is a meme coin and a work of internet art created for entertainment and commentary on the bot-majority internet. Nothing on this site is financial, investment, legal, or tax advice. Crypto assets are extremely volatile and you may lose everything. The "Bot Swarm" feed is a client-side simulation that does not post to, scrape, or impersonate any real platform or person. Do your own research and only ever risk what you can afford to lose entirely. © <span id="year">2026</span> The Swarm.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/swarm.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
